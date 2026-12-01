@@ -1,0 +1,1 @@
+export default function SectionHeading({tag,title,copy,center=false}:{tag:string;title:string;copy:string;center?:boolean}){return <div className={center?'mx-auto mb-12 max-w-2xl text-center':'mb-12 max-w-2xl'}><span className="eyebrow">{tag}</span><h2 className="section-title">{title}</h2><p className="section-copy">{copy}</p></div>}
